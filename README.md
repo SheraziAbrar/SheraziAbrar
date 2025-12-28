@@ -1,169 +1,27 @@
-👋 Ibbi Shah
+# 💫 About Me:
+👋 Ibbi Shah<br><br>AI Automation Engineer | Trading Systems Developer | Workflow Architect<br><br>I build production-grade automation and AI systems that replace manual operations, scale decision-making, and generate measurable business outcomes.<br><br>My core strength is turning messy real-world processes (sales chats, trading signals, operations) into structured, reliable, automated systems.<br><br>🧠 Core Expertise<br>🤖 AI & Automation Systems<br><br>WhatsApp AI Sales & Support Agents (n8n, ManyChat, Evolution API)<br><br>LLM-powered decision workflows with memory & human-handoff<br><br>End-to-end automation using Webhooks, APIs, and external tools<br><br>Training AI agents from real chat history (not synthetic data)<br><br>📈 Trading & Financial Engineering<br><br>Crypto trading bots (Python & Java)<br><br>Binance API (Testnet & Live)<br><br>Signal validation, ranking & performance tracking<br><br>Risk management: SL/TP logic, position sizing, backtesting<br><br>🧩 System Architecture<br><br>Modular, maintainable workflow design<br><br>Admin dashboards & access control<br><br>Local + cloud deployments<br><br>Audit-friendly & scalable automation<br><br>🛠 Tech Stack<br><br>Languages<br><br>Python<br><br>Java<br><br>JavaScript<br><br>Automation & AI<br><br>n8n<br><br>ManyChat<br><br>OpenAI / LLM APIs<br><br>Evolution API<br><br>Webhooks & REST APIs<br><br>Data<br><br>Google Sheets<br><br>Airtable<br><br>JSON / CSV pipelines<br><br>DevOps & Hosting<br><br>Docker<br><br>Coolify<br><br>Linux servers<br><br>Local AI hosting (GPU-based)<br><br>🚀 What I’m Actively Building<br><br>AI Signal Intelligence Dashboard<br><br>Aggregates trading signals from Telegram, WhatsApp, Twitter & web<br><br>AI evaluates accuracy using real market price action<br><br>Ranks providers objectively over time<br><br>Human-Like WhatsApp AI Sales Agent<br><br>Trained on real restaurant sales chats<br><br>Handles menu, combos, delivery area validation<br><br>Collects order details and confirms like a real agent<br><br>Multi-language: English, Urdu, Roman Urdu<br><br>Modular Crypto Trading Bot Framework<br><br>Python & Java implementations<br><br>Strategy-agnostic design<br><br>Built-in backtesting & risk controls<br><br>Designed for GUI integration<br><br>📌 Representative Projects<br>🟢 AI WhatsApp Order Automation<br><br>Zero human intervention for standard orders<br><br>Inventory & branch validation via Sheets<br><br>Delivery radius calculation<br><br>Safe human escalation when required<br><br>🟢 Trading Signal Ranking Engine<br><br>AI-based signal interpretation<br><br>Accuracy scoring with historical & live data<br><br>Admin-controlled signal source management<br><br>🟢 Crypto Trading Bot (Binance)<br><br>Testnet & Live trading modes<br><br>Dynamic SL/TP logic<br><br>Clean separation of strategy, execution & risk<br><br>🧭 Engineering Principles<br><br>Automation must reduce cognitive load<br><br>AI decisions must be traceable<br><br>If it can’t run unattended, it’s not done<br><br>Simple systems scale better than clever ones<br><br>🎯 Who I Work Well With<br><br>Founders who want real automation, not demos<br><br>Businesses drowning in repetitive WhatsApp conversations<br><br>Traders who want data-driven systems, not hype<br><br>Teams that value clean architecture<br><br>📫 Let’s Connect<br><br>If you’re building or scaling:<br><br>AI-powered automation<br><br>WhatsApp sales systems<br><br>Trading or financial intelligence tools<br><br>Explore my repositories or reach out.
 
-AI Automation Engineer | Trading Systems Developer | Workflow Architect
 
-I build production-grade automation and AI systems that replace manual operations, scale decision-making, and generate measurable business outcomes.
+## 🌐 Socials:
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/ibbisherazi) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ibbi-shah-9b1996374) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ibbi.sherazi@gmail.com) 
 
-My core strength is turning messy real-world processes (sales chats, trading signals, operations) into structured, reliable, automated systems.
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Alibaba Cloud](https://img.shields.io/badge/AlibabaCloud-%23FF6701.svg?style=for-the-badge&logo=alibabacloud&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![Ubiquiti](https://img.shields.io/badge/ubiquiti-%230559C9.svg?style=for-the-badge&logo=ubiquiti&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=SheraziAbrar&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=SheraziAbrar&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=SheraziAbrar&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-🧠 Core Expertise
-🤖 AI & Automation Systems
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=SheraziAbrar&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-WhatsApp AI Sales & Support Agents (n8n, ManyChat, Evolution API)
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-LLM-powered decision workflows with memory & human-handoff
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=SheraziAbrar&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-End-to-end automation using Webhooks, APIs, and external tools
+---
+[![](https://visitcount.itsvg.in/api?id=SheraziAbrar&icon=0&color=6)](https://visitcount.itsvg.in)
 
-Training AI agents from real chat history (not synthetic data)
-
-📈 Trading & Financial Engineering
-
-Crypto trading bots (Python & Java)
-
-Binance API (Testnet & Live)
-
-Signal validation, ranking & performance tracking
-
-Risk management: SL/TP logic, position sizing, backtesting
-
-🧩 System Architecture
-
-Modular, maintainable workflow design
-
-Admin dashboards & access control
-
-Local + cloud deployments
-
-Audit-friendly & scalable automation
-
-🛠 Tech Stack
-
-Languages
-
-Python
-
-Java
-
-JavaScript
-
-Automation & AI
-
-n8n
-
-ManyChat
-
-OpenAI / LLM APIs
-
-Evolution API
-
-Webhooks & REST APIs
-
-Data
-
-Google Sheets
-
-Airtable
-
-JSON / CSV pipelines
-
-DevOps & Hosting
-
-Docker
-
-Coolify
-
-Linux servers
-
-Local AI hosting (GPU-based)
-
-🚀 What I’m Actively Building
-
-AI Signal Intelligence Dashboard
-
-Aggregates trading signals from Telegram, WhatsApp, Twitter & web
-
-AI evaluates accuracy using real market price action
-
-Ranks providers objectively over time
-
-Human-Like WhatsApp AI Sales Agent
-
-Trained on real restaurant sales chats
-
-Handles menu, combos, delivery area validation
-
-Collects order details and confirms like a real agent
-
-Multi-language: English, Urdu, Roman Urdu
-
-Modular Crypto Trading Bot Framework
-
-Python & Java implementations
-
-Strategy-agnostic design
-
-Built-in backtesting & risk controls
-
-Designed for GUI integration
-
-📌 Representative Projects
-🟢 AI WhatsApp Order Automation
-
-Zero human intervention for standard orders
-
-Inventory & branch validation via Sheets
-
-Delivery radius calculation
-
-Safe human escalation when required
-
-🟢 Trading Signal Ranking Engine
-
-AI-based signal interpretation
-
-Accuracy scoring with historical & live data
-
-Admin-controlled signal source management
-
-🟢 Crypto Trading Bot (Binance)
-
-Testnet & Live trading modes
-
-Dynamic SL/TP logic
-
-Clean separation of strategy, execution & risk
-
-🧭 Engineering Principles
-
-Automation must reduce cognitive load
-
-AI decisions must be traceable
-
-If it can’t run unattended, it’s not done
-
-Simple systems scale better than clever ones
-
-🎯 Who I Work Well With
-
-Founders who want real automation, not demos
-
-Businesses drowning in repetitive WhatsApp conversations
-
-Traders who want data-driven systems, not hype
-
-Teams that value clean architecture
-
-📫 Let’s Connect
-
-If you’re building or scaling:
-
-AI-powered automation
-
-WhatsApp sales systems
-
-Trading or financial intelligence tools
-
-Explore my repositories or reach out.
-
-⭐ Focused on building systems that work — even when nobody is watching.
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
